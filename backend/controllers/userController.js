@@ -1,8 +1,6 @@
 import handleAsyncError from "../middleware/handleAsyncError.js"
 import User from "../models/userModel.js"
 import HandleError from "../utils/handleError.js"
-import { sendToken } from "../utils/jwtToken.js"
-import { sendEmail } from "../utils/sendEmail.js"
 import crypto from "crypto";
 import mongoose from "mongoose";
 
